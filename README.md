@@ -1,1 +1,0 @@
-# iGEM-2025-FBA-model-P-Putida-with-rhamnolipid-pathway
